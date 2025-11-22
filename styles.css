@@ -1,0 +1,95 @@
+.size-sm { max-width: 480px }
+.size-md { max-width: 768px }
+.size-lg { max-width: 850px }
+.size-xl { max-width: 1080px }
+
+.hero-container > .inner {
+	width: 100% !important;
+	max-width: 73rem !important;
+}
+
+.hero-right {
+	width: 50vw !important;
+	margin-right: calc(50% - 50vw) !important;
+}
+
+.gradient-mesh {
+	background-color: hsla(333, 0%, 100%, 1);
+	background-image: radial-gradient(circle at 0% 0%, hsla(54.03726708074534, 100%, 68%, 0.25) 3.1210986267166043%, transparent 40%), radial-gradient(circle at 20% 0%, hsla(354.33070866141736, 100%, 75%, 0.25) 3.1210986267166043%, transparent 40%), radial-gradient(circle at 40% 0%, hsla(279.68503937007875, 100%, 75%, 0.25) 3.1210986267166043%, transparent 40%), radial-gradient(circle at 60% 0%, hsla(216.22641509433964, 100%, 57%, 0.25) 3.1210986267166043%, transparent 40%), radial-gradient(circle at 80% 0%, hsla(180.7317073170732, 100%, 67%, 0.25) 3.1210986267166043%, transparent 40%), radial-gradient(circle at 100% 0%, hsla(183.52941176470586, 100%, 50%, 0.25) 3%, transparent 40%);
+	background-blend-mode: normal, normal, normal, normal, normal, normal;
+}
+
+.button { transition: all 0.2s ease-out; }
+
+.button:hover {
+	transform: translate(0px, 5px);
+	box-shadow: 0px 0px 0px 0px;
+}
+
+.button:active { scale: 98% 98% 100%; }
+
+.eyebrow {
+	display: inline-block !important;
+	text-align: center !important;
+}
+
+.features > .inner { gap: 2rem; }
+
+.process > .inner { gap: 2rem; }
+
+.advantage > .inner { gap: 2rem; }
+
+.bottomcta > .inner { gap: 2rem; }
+
+
+.faq-separated-child {
+	box-shadow: 0 5px 0 0 #000000ff;
+	margin-bottom: 1.5rem !important;
+}
+
+.footer-link-wrapper > .inner { gap: 1.5rem !important; }
+
+.footer-link-wrapper div div { flex: 0 1 auto !important; }
+
+.footer-link a {
+	transition: all 0.2s ease-out;
+	text-decoration: none !important;
+}
+
+.footer-link a:hover { color: #9efff3 }
+
+@media (max-width: 767px) {
+	.gradient-mesh {
+		background-color: hsla(333, 0%, 100%, 1);
+		background-image: radial-gradient(circle at 0% 1%, hsla(54.03726708074534, 100%, 68%, 0.3) 3.1210986267166043%, transparent 40%), radial-gradient(circle at 18% 31%, hsla(354.33070866141736, 100%, 75%, 0.3) 3.1210986267166043%, transparent 40%), radial-gradient(circle at 85% 31%, hsla(279.68503937007875, 100%, 75%, 0.3) 3.1210986267166043%, transparent 40%), radial-gradient(circle at 50% 0%, hsla(180.7317073170732, 100%, 67%, 0.3) 3.1210986267166043%, transparent 40%), radial-gradient(circle at 99% 1%, hsla(183.52941176470586, 100%, 50%, 0.3) 3%, transparent 40%);
+		background-blend-mode: normal, normal, normal, normal, normal;
+    }
+    
+    .hero-container > .inner {
+    	flex-direction: column-reverse !important;
+    }
+
+    .hero-left {
+        text-align: center !important;
+    }
+
+    .hero-right {
+        width: 100% !important;
+    }
+
+    .footer-link-wrapper > .inner {
+        justify-content: center !important;
+    }
+
+    .social-wrapper > .inner {
+        justify-content: center !important;
+    }
+
+    .footer-logo > .inner {
+        align-items: center !important;
+    }
+
+    .footer-copyright > .inner {
+        align-items: center !important;
+    }
+}
